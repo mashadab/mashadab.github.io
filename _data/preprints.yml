@@ -17,8 +17,8 @@
   venue: "Under review in Journal of Hydrology"
   year: "202X"
 
-- title: "Assessing challenges for U.S.-based polar early career scientists during science policy upheaval"
-  authors: "Fairuz Ishraque<sup>*</sup>, Mohammad Afzal Shadab<sup>*</sup>, Kevin Shionalyn, Neosha Narayanan, Meghan Schaberg, Shreyas Gaikwad, Izuchukwu Ezukanma, and Olga Lauter"
+- title: "Assessing challenges for U.S.-based polar early career scientists during science policy changes"
+  authors: "Fairuz Ishraque<sup>*</sup>, Mohammad Afzal Shadab<sup>*</sup>, Kevin Shionalyn, Neosha Gupta Narayanan, Meghan Schaberg, Shreyas Sunil Gaikwad, Izuchukwu Ezukanma, Olga Lauter, and John A. Higgins"
   venue: "Under minor revision in Journal of Glaciology"
   year: "202X"
   note: "<sup>*</sup>Equal first authors named alphabetically."
@@ -26,7 +26,7 @@
 
 - title: "One-dimensional model equations for unsteady axisymmetric free-boundary potential flow in porous media"
   authors: "Carmine Di Nucci<sup>*</sup>, Mohammad Afzal Shadab<sup>*</sup>, Piera Fischione<sup>*</sup>, Daniele Celli<sup>*</sup>, Davide Pasquali<sup>*</sup>, and Marcello Di Risio<sup>*</sup>"
-  venue: "Under review in Environmental Fluid Mechanics"
+  venue: "Under review in Advances in Water Resources"
   year: "202X"
   note: "<sup>*</sup>Equal contribution."
   url: https://doi.org/10.31223/X5DZ5P
@@ -44,6 +44,18 @@
   url: https://cdrxiv.org/preprint/489
 
 - title: "Considerations for the application of Earth science groundwater models to Mars"
-  authors: "Kiara Garduno, Kyra Adams, Laura M. Barge, Eloi Campubi, Mohammad Afzal Shadab, Bronwyn L. Teece, Mohit Melwani Daswani, Abigail Fraeman, and Jessica M. Weber"
+  authors: "Kiara Garduno Perez, Kyra Adams, Laura M. Barge, Eloi Campubi, Mohammad Afzal Shadab, Bronwyn L. Teece, Mohit Melwani Daswani, Abigail Fraeman, and Jessica M. Weber"
   venue: "Under review in The Planetary Science Journal"
   year: "202X"
+
+- title: "Community estimates of global glacier distribution and changes from observations"
+  authors: "Glacier Mass Balance Intercomparison Exercise Team (incl. Mohammad Afzal Shadab)"
+  venue: "Under review in Nature Reviews Earth & Environment"
+  year: "202X"
+  note: "Invited review."
+
+- title: "Observations and modeling of hydrofracture on ice sheets"
+  authors: "S. Buzzard, T. Chudley<sup>*</sup>, R. Duddu<sup>*</sup>, T. Hageman<sup>*</sup>, B. Lipovsky<sup>*</sup>, J. Mejia<sup>*</sup>, and Mohammad Afzal Shadab<sup>*</sup>"
+  venue: "Under review in Reviews of Geophysics"
+  year: "202X"
+  note: "<sup>*</sup>Equal contribution."
