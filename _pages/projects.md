@@ -170,7 +170,7 @@ Investigating how physical process representations affect large-scale integrated
 </video>
 </div>
 
-<p class="project-links">Paper in preparation</p>
+<p class="project-links">Manuscript under review</p>
 </div>
 
 <div class="project-card">
