@@ -1,3 +1,13 @@
+- title: "HydroFirn: A numerical model for large-scale multidimensional firn hydrology"
+  authors: "Mohammad Afzal Shadab, Surendra Adhikari, C. Max Stevens, Asa K. Rennermalm, Jing Xiao, Marc A. Hesse, and Reed M. Maxwell"
+  id: shadab2026_HydroFirn
+  journal: "Journal of Glaciology"
+  info: "pp. 1–39"
+  year: 2026
+  doi: https://doi.org/10.1017/jog.2026.10233
+  code: https://github.com/mashadab/HydroFirn
+  abstract: "Observations show the multidimensional dynamics of meltwater and distribution of ice layers in the firn on the Greenland Ice Sheet. However, state-of-the-art large-scale models for firn hydrology are essentially one-dimensional, limiting their ability to explain observed datasets and failing to reduce uncertainty in surface mass balance and sea-level rise estimates. Here, we present a large-scale, multidimensional, multiphase, and thermomechanical model to simulate firn hydrology. The model is highly efficient due to a novel algorithm in which an extra equation for pressure is solved only in saturated regions. Furthermore, the model can apply spatially heterogeneous boundary conditions to the unsaturated-saturated domain and allows for the dynamic formation of fully impermeable ice layers. The numerical results show excellent comparisons against analytic solutions to one- and two-dimensional problems that involve coupled unsaturated-saturated flows, thermodynamics, and phase change. We further apply the model to investigate field data from southwest Greenland and find that lateral heterogeneities strongly influence the depth of melt percolation and ice layer formation. Improved understanding of these local, multidimensional processes will provide physics-based constraints on firn densification, reduce uncertainty in converting altimetric elevation change to mass change, and improve estimates of freshwater fluxes to the ocean under a warming climate."
+
 - title: "A unified kinematic wave theory for melt infiltration into firn"
   authors: "Mohammad Afzal Shadab, Anja Rutishauser, Cyril Grima, and Marc Andre Hesse"
   url: shadab2025_UKWT
