@@ -33,20 +33,9 @@ permalink: /publications/
 {{ preprint.authors }}<br/>
 <i>{{ preprint.venue }}</i>{% if preprint.status %} · {{ preprint.status }}{% endif %}{% if preprint.year %} ({{ preprint.year }}){% endif %}<br/>
 {% if preprint.note %}<small>{{ preprint.note }}</small><br/>{% endif %}
-{% if preprint.url %}<a href="{{ preprint.url }}" target="_blank"><button type="button" class="btn btn-sm btn-primary">PREPRINT</button></a>{% endif %}
-{% if preprint.code %}<a href="{{ preprint.code }}" target="_blank"><button type="button" class="btn btn-sm btn-secondary">CODE</button></a>{% endif %}
+<div markdown="0" style="display:flex; flex-wrap:wrap; align-items:center; gap:4px;">{% if preprint.url %}<a href="{{ preprint.url }}" target="_blank" class="btn btn-sm btn-primary" role="button">PREPRINT</a>{% endif %}{% if preprint.code %}<a href="{{ preprint.code }}" target="_blank" class="btn btn-sm btn-secondary" role="button">CODE</a>{% endif %}{% if preprint.video %}<a data-toggle="collapse" href="#{{ preprint.id }}-video" class="btn btn-sm btn-info" role="button" aria-expanded="false" aria-controls="{{ preprint.id }}-video">VIDEO</a>{% elsif preprint.video_url %}<a href="{{ preprint.video_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-info" role="button">VIDEO</a>{% endif %}</div>
 {% if preprint.video %}
-<a data-toggle="collapse" href="#{{ preprint.id }}-video" class="btn btn-sm btn-info" role="button" aria-expanded="false" aria-controls="{{ preprint.id }}-video">VIDEO</a>
-<div class="collapse" id="{{ preprint.id }}-video">
-  <div class="well-collapse">
-    <video controls playsinline preload="none" style="width:100%; max-width:800px; max-height:75vh;">
-      <source src="{{ preprint.video | relative_url }}" type="video/mp4">
-      <a href="{{ preprint.video | relative_url }}">Watch video</a>
-    </video>
-  </div>
-</div>
-{% elsif preprint.video_url %}
-<a href="{{ preprint.video_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-info" role="button">VIDEO</a>
+<div class="collapse" id="{{ preprint.id }}-video" markdown="0"><div class="well-collapse"><video controls playsinline preload="metadata" src="{{ preprint.video | relative_url }}" style="display:block; width:100%; max-width:800px; max-height:75vh;"></video><a href="{{ preprint.video | relative_url }}" target="_blank" rel="noopener" class="small">Open video in a new tab</a></div></div>
 {% endif %}
 </div>
 {% endfor %}
@@ -167,14 +156,7 @@ permalink: /publications/
 
 
 {% if publi.video %}
-<div class="collapse" id="{{publi.url | default: publi.id}}-video">
-  <div class="well-collapse">
-    <video controls playsinline preload="none" style="width:100%; max-width:800px;">
-      <source src="{{ publi.video | relative_url }}" type="video/mp4">
-      <a href="{{ publi.video | relative_url }}">Watch video</a>
-    </video>
-  </div>
-</div>
+<div class="collapse" id="{{publi.url | default: publi.id}}-video" markdown="0"><div class="well-collapse"><video controls playsinline preload="metadata" src="{{ publi.video | relative_url }}" style="display:block; width:100%; max-width:800px; max-height:75vh;"></video><a href="{{ publi.video | relative_url }}" target="_blank" rel="noopener" class="small">Open video in a new tab</a></div></div>
 {% endif %}
 {% if bibtest == true %}
 <div class="collapse" id="{{publi.url}}2"><div class="well-collapse">

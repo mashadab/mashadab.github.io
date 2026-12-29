@@ -130,14 +130,7 @@ permalink: /articles/
 
 
 {% if publi.video %}
-<div class="collapse" id="{{publi.url | default: publi.id}}-video">
-  <div class="well-collapse">
-    <video controls playsinline preload="none" style="width:100%; max-width:800px;">
-      <source src="{{ publi.video | relative_url }}" type="video/mp4">
-      <a href="{{ publi.video | relative_url }}">Watch video</a>
-    </video>
-  </div>
-</div>
+<div class="collapse" id="{{publi.url | default: publi.id}}-video" markdown="0"><div class="well-collapse"><video controls playsinline preload="metadata" src="{{ publi.video | relative_url }}" style="display:block; width:100%; max-width:800px; max-height:75vh;"></video><a href="{{ publi.video | relative_url }}" target="_blank" rel="noopener" class="small">Open video in a new tab</a></div></div>
 {% endif %}
 {% if bibtest == true %}
 <div class="collapse" id="{{publi.url}}2"><div class="well-collapse">
