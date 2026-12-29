@@ -120,7 +120,7 @@ permalink: /articles/
   <b>{{ publi.title }}</b><br/>
   {{ publi.authors | replace_first: 'S. H. Bryngelson', '<b>S. H. Bryngelson</b>'}}<br/>
   <i>{{ publi.journal }}</i> {% if publi.info %}{{publi.info}}{% endif %} {% if publi.year %}({{publi.year}}){% endif %}<br/>
-  {% if publi.url %}<a href="{{ site.url }}{{ site.baseurl }}/papers/{{ publi.url }}.pdf" target="_blank"><button type="button" class="btn btn-sm btn-success">PDF</button></a>{% endif %} {% if publi.doi %}<a href="{{ publi.doi }}" target="_blank"><button type="button" class="btn btn-sm btn-primary">DOI</button></a> {% endif %}{% if bibtest == true %} <a data-toggle="collapse" href="#{{publi.url}}2" class="btn btn-sm btn-warning" role="button" aria-expanded="false" aria-controls="{{publi.url}}2">BIB</a> {% endif %}{% if publi.abstract %} <a data-toggle="collapse" href="#{{publi.url | default: publi.id}}" class="btn btn-sm btn-danger" role="button" aria-expanded="false" aria-controls="{{publi.url | default: publi.id}}">ABSTRACT</a>{% endif %}
+  {% if publi.url %}<a href="{{ site.url }}{{ site.baseurl }}/papers/{{ publi.url }}.pdf" target="_blank"><button type="button" class="btn btn-sm btn-success">PDF</button></a>{% endif %} {% if publi.doi %}<a href="{{ publi.doi }}" target="_blank"><button type="button" class="btn btn-sm btn-primary">DOI</button></a> {% endif %}{% if bibtest == true %} <a data-toggle="collapse" href="#{{publi.url}}2" class="btn btn-sm btn-warning" role="button" aria-expanded="false" aria-controls="{{publi.url}}2">BIB</a> {% endif %}{% if publi.abstract %} <a data-toggle="collapse" href="#{{publi.url | default: publi.id}}" class="btn btn-sm btn-danger" role="button" aria-expanded="false" aria-controls="{{publi.url | default: publi.id}}">ABSTRACT</a>{% endif %}{% if publi.video %} <a data-toggle="collapse" href="#{{publi.url | default: publi.id}}-video" class="btn btn-sm btn-info" role="button" aria-expanded="false" aria-controls="{{publi.url | default: publi.id}}-video">VIDEO</a>{% elsif publi.video_url %} <a href="{{ publi.video_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-info" role="button">VIDEO</a>{% endif %}
 
 {% if publi.abstract %}
 <div class="collapse" id="{{publi.url | default: publi.id}}"><div class="well-collapse">
@@ -128,6 +128,17 @@ permalink: /articles/
 </div></div>
 {% endif %}
 
+
+{% if publi.video %}
+<div class="collapse" id="{{publi.url | default: publi.id}}-video">
+  <div class="well-collapse">
+    <video controls playsinline preload="none" style="width:100%; max-width:800px;">
+      <source src="{{ publi.video | relative_url }}" type="video/mp4">
+      <a href="{{ publi.video | relative_url }}">Watch video</a>
+    </video>
+  </div>
+</div>
+{% endif %}
 {% if bibtest == true %}
 <div class="collapse" id="{{publi.url}}2"><div class="well-collapse">
 <iframe src='{{site.url}}{{site.baseurl}}/papers/{{publi.url}}.txt' scrolling='yes' width="100%" height="210px" frameborder='0'></iframe>

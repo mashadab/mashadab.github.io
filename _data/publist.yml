@@ -6,6 +6,7 @@
   year: 2026
   doi: https://doi.org/10.1017/jog.2026.10233
   code: https://github.com/mashadab/HydroFirn
+  video: /assets/HydroFirn_publication_video_final.mp4
   abstract: "Observations show the multidimensional dynamics of meltwater and distribution of ice layers in the firn on the Greenland Ice Sheet. However, state-of-the-art large-scale models for firn hydrology are essentially one-dimensional, limiting their ability to explain observed datasets and failing to reduce uncertainty in surface mass balance and sea-level rise estimates. Here, we present a large-scale, multidimensional, multiphase, and thermomechanical model to simulate firn hydrology. The model is highly efficient due to a novel algorithm in which an extra equation for pressure is solved only in saturated regions. Furthermore, the model can apply spatially heterogeneous boundary conditions to the unsaturated-saturated domain and allows for the dynamic formation of fully impermeable ice layers. The numerical results show excellent comparisons against analytic solutions to one- and two-dimensional problems that involve coupled unsaturated-saturated flows, thermodynamics, and phase change. We further apply the model to investigate field data from southwest Greenland and find that lateral heterogeneities strongly influence the depth of melt percolation and ice layer formation. Improved understanding of these local, multidimensional processes will provide physics-based constraints on firn densification, reduce uncertainty in converting altimetric elevation change to mass change, and improve estimates of freshwater fluxes to the ocean under a warming climate."
 
 - title: "A unified kinematic wave theory for melt infiltration into firn"
@@ -17,6 +18,7 @@
   year: 2025
   doi: https://doi.org/10.1017/jog.2025.10055
   code: https://github.com/mashadab/unified-kinematic-wave-theory
+  video_url: https://www.youtube.com/watch?v=Rkk2JMgiuZQ
   abstract: "Motivated by the ponding and refreezing of meltwater in firn, we analyze the interaction of liquid water and non-reactive gas with porous ice by developing a unified kinematic wave theory. The wave theory is based on the conservation of composition and enthalpy, coupling advective heat and mass transport in firn, and encompasses cases of meltwater perching where the conventional kinematic wave approximation fails. For simple initial conditions (Riemann problems), this model allows for self-similar solutions that reveal the structure of melting/refreezing fronts, with analytical solutions provided for 12 basic cases of physical relevance encountered in the literature. These solutions offer insights into processes such as the formation of frozen fringes, the perching of meltwater on low-porosity layers, and conditions for impermeable ice layer formation. This theoretical framework can enhance our understanding of the partitioning between meltwater infiltration and surface runoff, which influences surface mass loss from ice sheets and contributes to sea level rise. Furthermore, these analytic solutions serve as benchmarks for numerical models and can aid in the improvement and comparison of firn hydrology, ice-sheet, and Earth system models."
 
 - title: "Infiltration Dynamics on Early Mars: Geomorphic, Climatic, and Water Storage Implications"
@@ -100,6 +102,7 @@
 - title: "Investigating steady unconfined groundwater flow using Physics Informed Neural Networks"
   authors: "Mohammad Afzal Shadab, Dingcheng Luo, Eric Hiatt, Yiran Shen, Marc Andre Hesse"
   url: shadab_PINNsGW_2023
+  video_url: https://www.youtube.com/watch?v=ODjWHW4e_qk
   image: 
   journal: "Advances in Water Resources, Elsevier"
   info: 
@@ -118,6 +121,7 @@
   year: 2022
   doi: https://doi.org/10.1029/2022WR032963
   code: https://github.com/mashadab/hyperbolic-infiltration-theory
+  video_url: https://www.youtube.com/watch?v=TvN25ZQR9P8
   abstract: "Understanding the controls on the infiltration of precipitation into soil is an important problem in hydrology and its representation in heterogeneous media is still challenging. Here we investigate the reduction of gravity-driven infiltration by the development of a saturated region due to the downward decrease in porosity and/or hydraulic conductivity. The formation of a saturated region chokes the flow and leads to a rising perched water table that causes ponding even when rainfall intensity is lower than the surface infiltration capacity. Mathematically this problem is interesting, because its governing partial differential equation switches from hyperbolic in the unsaturated region to elliptic in the saturated region. To analyze this coupled unsaturated-saturated flow we develop an extended kinematic wave analysis in the limit of no capillary forces. This theory provides a general framework to solve gravity-dominated infiltration problems for arbitrary downward decrease in porosity and/or conductivity. We apply the framework to three soil profiles (two-layer, exponential and power-law decay with depth) and develop (semi-) analytic solutions for evolution of the water saturation. For the case of a two-layer soil the saturated flux, and therefore the front speeds, are constant which allows explicit analytic solutions that agree well with Hydrus-1D. All solutions show excellent agreement with our numerical solutions of the governing equations in the limit of no capillary forces. Similarly, our solutions compare well with experimental data for infiltration into a multi-layer soil with declining hydraulic conductivity."
 
 - title: "Fifth-order finite-volume WENO on cylindrical grids"
